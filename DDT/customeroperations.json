@@ -1,0 +1,9 @@
+
+{
+    "depositAmount": "500",
+    "withdrawAmount": "200",
+    "depositMessage": "Deposit Successful",
+    "withdrawMessage": "Transaction successful",
+    "depositTransaction": "500",
+    "withdrawTransaction": "200"
+}
